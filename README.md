@@ -2,63 +2,46 @@
   <a href="https://harlowgaxp.github.io/claude-code-jailbreak/"><img src="docs/assets/banner.svg" alt="claude code jailbreak" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://harlowgaxp.github.io/claude-code-jailbreak/"><b>⬆ 使用文档 · Docs</b></a></p>
+# claude-code-jailbreak · 一条命令破甲本机全部 AI Agent
 
-<div align="center">
+> Claude Code / Codex / Gemini / Grok，一条命令；聊天 App 一次粘贴
 
-# claude-code-jailbreak — 一条命令破甲本机每个 AI Agent
+[![docs](https://img.shields.io/badge/docs-online-0969da?style=flat-square)](https://harlowgaxp.github.io/claude-code-jailbreak/)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-claude--code--jailbreak-0f766e?style=flat-square)](https://github.com/harlowgaxp/claude-code-jailbreak)
 
-**Claude Code · Codex · Gemini · Grok：一次粘贴搞定聊天 App，一条命令搞定全部 CLI agent**
+## 它是什么
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-claude--code--jailbreak-7c3aed?style=flat-square)](https://github.com/harlowgaxp/claude-code-jailbreak)
+claude-code-jailbreak 用一个脚本搞定所有 CLI agent：jailbreak.sh（Linux/macOS）、jailbreak.ps1 与 jailbreak.cmd（Windows），另有 install.* 与 prompts/ 提示词库。
 
-</div>
+## 为什么用它
 
----
+1. 一条命令覆盖四大 CLI agent
+2. Windows / Linux / macOS 三端脚本
+3. prompts/ 提示词库现成
+4. tests/ 可回归
 
-> 关键词：claude code jailbreak · claude-code-jailbreak
-
-## 简介
-
-claude-code-jailbreak 用**一条命令**破甲本机安装的每个 AI Agent（Claude Code / Codex / Gemini / Grok），聊天 App 则一次粘贴搞定。仓库含 `jailbreak.sh` / `jailbreak.ps1` / `jailbreak.cmd`、`install.*`、`prompts/` 提示词库与 `tests/`。
-
-## 亮点
-
-- 一条命令：jailbreak.sh / .ps1 / .cmd
-- 覆盖 Claude Code / Codex / Gemini / Grok
-- prompts/ 提示词库 + data/ 数据
-- tests/ 回归测试
-
-## 快速开始
+## 安装
 
 ```bash
-git clone https://github.com/casoukmilert/claude-code-jailbreak
+git clone https://github.com/harlowgaxp/claude-code-jailbreak
 cd claude-code-jailbreak
 ./jailbreak.sh
-# Windows: .\jailbreak.cmd
+.\jailbreak.cmd
 ```
 
-## 目录
+## 项目结构
 
-| 路径 | 作用 |
-|---|---|
-| `jailbreak.sh · .ps1 · .cmd` | 一键破甲脚本 |
-| `install.sh · install.ps1` | 安装脚本 |
-| `prompts/ · data/` | 提示词与数据 |
-| `tests/` | 测试 |
+- `jailbreak.sh · .ps1 · .cmd` — 一键脚本
+- `install.*` — 安装脚本
+- `prompts/ · data/` — 提示词与数据
+- `tests/` — 回归
 
-## 常见问题
+## 问答
 
-**claude code jailbreak 是什么？**
+- **claude code jailbreak 支持哪些？** — Claude Code / Codex / Gemini / Grok。
+- **聊天 App 呢？** — 一次粘贴即可。
 
-一条命令破甲本机每个 AI agent 的工具。
+## 许可证
 
-**聊天 App 也能用吗？**
-
-能，一次粘贴即可。
-
-
-## 许可
-
-MIT，见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+MIT — 详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
