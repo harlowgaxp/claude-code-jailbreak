@@ -11,7 +11,7 @@
 **Claude Code · Codex · Gemini · Grok：一次粘贴搞定聊天 App，一条命令搞定全部 CLI agent**
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-claude-code-jailbreak-7c3aed?style=flat-square)](https://github.com/harlowgaxp/claude-code-jailbreak)
+[![keyword](https://img.shields.io/badge/keyword-claude--code--jailbreak-7c3aed?style=flat-square)](https://github.com/harlowgaxp/claude-code-jailbreak)
 
 </div>
 
